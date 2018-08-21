@@ -1,1 +1,1 @@
-Initial Home page
+[Феничка](https://github.com/planescape-mud/planescape_code/wiki/Fenia)
