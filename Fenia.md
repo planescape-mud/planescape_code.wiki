@@ -35,7 +35,9 @@
 ***
 `OnDeath = function(ch, killer)`
 - Вызывается, когда персонажа **ch** убил **killer**
-
+***
+`OnSpeech = function(listener, talker, msg)`
+- Вызывается, когда персонаж **talker** произнес фразу **msg** рядом с мобом **listener**
 
 
 
