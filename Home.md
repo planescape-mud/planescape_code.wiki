@@ -1,1 +1,1 @@
-[Феничка](https://github.com/planescape-mud/planescape_code/wiki/Fenia)
+[Феня: триггера мобов, предметов комнат](https://github.com/planescape-mud/planescape_code/wiki/Fenia-triggers)
