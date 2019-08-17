@@ -7,16 +7,17 @@
 * SSL-сертификат, выданный с помощью letsencrypt
 * nginx-сервер, с конфигурацией в /etc/nginx
 * cайт на Django CMS, запускаемый с помощью gunicorn
+* [веб-клиент](https://github.com/planescape-mud/mudjs)
 * прокси между telnet и websocket, [websockify](https://github.com/planescape-mud/websockify)
 
 
 ## nginx-сервер
-
+При настройке с нуля надо сперва установить nginx:
 ```bash
 sudo apt-get install nginx
 ```
 
-Дефаултная конфигурация (```/etc/nginx/sites-available/default```) после установки сертификата будет выглядеть так:
+Дефаултную конфигурацию (```/etc/nginx/sites-available/default```) менять не придется и после установки сертификата она будет выглядеть так:
 
 ```
 server {
@@ -37,7 +38,8 @@ server {
 }
 ```
 
-Конфигурация для Django CMS и websockify (```/etc/nginx/sites-available/planescape.su```) после установки сертификата:
+Конфигурацию для Django CMS и websockify необходимо создать в файле ```/etc/nginx/sites-available/planescape.su```) и прилинковать из каталога ```/etc/nginx/sites-enabled```. Итоговый файл после установки сертификата:
+
 ```
 upstream websockify {
         server 127.0.0.1:4321;
@@ -109,3 +111,24 @@ server {
     server_name planescape.su;
     return 404; # managed by Certbot
 }
+```
+
+## SSL-сертификат 
+
+Для установки ```certbot``` с нуля понадобится [инструкция с официального сайта](https://certbot.eff.org/lets-encrypt/ubuntuxenial-nginx).
+
+Чтобы получить новый сертификат и отредактировать конфигурацию ```nginx```:
+```
+sudo certbot --nginx
+```
+
+Для добавления нового домена в существующий сертификат:
+```
+sudo certbot certonly --nginx --cert-name planescape.su -d planescape.su,ps.virtustan.tk
+```
+
+## Веб-клиент
+
+Веб-клиент для Граней Мира является форком клиента mudjs.
+
+## Websockify
