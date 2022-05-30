@@ -5,3 +5,7 @@
 [Феня: восстановление базы и удаление старых файлов](https://github.com/planescape-mud/planescape_code/wiki/Fenia:-db-recovery-and-cleanup)
 
 [Сервер: расследование крашей](https://github.com/planescape-mud/planescape_code/wiki/%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80:-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%B9)
+
+[Текущая настройка хостинга](https://github.com/planescape-mud/planescape_code/wiki/Current-hosting)
+
+[Настройка хостинга с сайтом на Digital Oceans](https://github.com/planescape-mud/planescape_code/wiki/Hosting)
