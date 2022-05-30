@@ -8,4 +8,4 @@
 
 [Текущая настройка хостинга](https://github.com/planescape-mud/planescape_code/wiki/Current-hosting)
 
-[Настройка хостинга с сайтом на Digital Oceans](https://github.com/planescape-mud/planescape_code/wiki/Hosting)
+[Старая растройка хостинга с сайтом на Digital Ocean, 2018-2020](https://github.com/planescape-mud/planescape_code/wiki/Hosting)
